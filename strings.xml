@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ভিডিও ডাউনলোডার</string>
+    <string name="subtitle">ভিডিওর লিঙ্ক পেস্ট করুন, বাকিটা অ্যাপ করবে</string>
+    <string name="link_hint">ভিডিওর লিঙ্ক এখানে দিন</string>
+    <string name="paste">পেস্ট</string>
+    <string name="clear">মুছুন</string>
+    <string name="download">ডাউনলোড</string>
+    <string name="update_engine">ইঞ্জিন আপডেট (কাজ না করলে চাপুন)</string>
+    <string name="searching">ভিডিও খোঁজা হচ্ছে…</string>
+    <string name="updating">আপডেট হচ্ছে…</string>
+    <string name="invalid_link">সঠিক লিঙ্ক দিন (https:// দিয়ে শুরু)</string>
+    <string name="no_link_in_clipboard">ক্লিপবোর্ডে কোনো লিঙ্ক পাওয়া যায়নি</string>
+    <string name="age_title">বয়স নিশ্চিত করুন</string>
+    <string name="age_message">এই অ্যাপে প্রাপ্তবয়স্ক কনটেন্টের লিঙ্কও ব্যবহার করা যায়। চালিয়ে যেতে আপনার বয়স অবশ্যই ১৮ বা তার বেশি হতে হবে।</string>
+    <string name="age_yes">আমার বয়স ১৮+</string>
+    <string name="age_no">বের হন</string>
+    <string name="disclaimer">শুধু নিজের বা অনুমতিপ্রাপ্ত কনটেন্ট ডাউনলোড করুন। কপিরাইটযুক্ত কনটেন্ট ডাউনলোড আপনার দেশের আইনে নিষিদ্ধ হতে পারে এবং অনেক সাইটের নীতিমালারও পরিপন্থী। দায়িত্ব ব্যবহারকারীর।</string>
+</resources>
